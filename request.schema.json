@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "a": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000000000
+    },
+    "b": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000000000
+    },
+    "a_basis_points": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9999
+    },
+    "alert_z": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 10
+    }
+  },
+  "required": [
+    "a",
+    "b",
+    "a_basis_points",
+    "alert_z"
+  ],
+  "additionalProperties": false
+}

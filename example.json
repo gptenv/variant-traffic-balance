@@ -1,0 +1,14 @@
+{
+  "request": {
+    "a": 600,
+    "b": 400,
+    "a_basis_points": 5000,
+    "alert_z": 3
+  },
+  "result": {
+    "observations": 1000,
+    "expected_a": 500,
+    "z_score": 6.3246,
+    "signal": "review"
+  }
+}
